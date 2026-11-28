@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon glyph: a house with a film clapper inside. One colour, taken from ic_launcher_glyph (light and dark variants). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
+        <path android:pathData="M20,52 L54,22 L88,52" android:strokeColor="@color/ic_launcher_glyph" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+        <path android:pathData="M30,45 L30,85 L78,85 L78,45" android:strokeColor="@color/ic_launcher_glyph" android:strokeWidth="5.5" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+        <path android:pathData="M41,66 L67,66 L67,80 L41,80 Z" android:strokeColor="@color/ic_launcher_glyph" android:strokeWidth="4.5" android:strokeLineJoin="round"/>
+        <path android:pathData="M40.2,55.1 L65.9,51.4 L66.8,57.4 L41,61 Z" android:strokeColor="@color/ic_launcher_glyph" android:strokeWidth="4.5" android:strokeLineJoin="round"/>
+    </group>
+</vector>

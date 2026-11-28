@@ -1,0 +1,24 @@
+import json, socket, time, tinytuya
+def hdr(t): print("\n=== %s ===" % t, flush=True)
+# ---------- Tuya ----------
+hdr("TUYA")
+devs = {x['name']:x for x in json.load(open('tuya_devices.json'))}
+plug = devs['AVR']; p = tinytuya.OutletDevice(plug['id'],'192.168.1.13',plug['local_key'],version=3.5); p.set_socketTimeout(3)
+d = p.status()['dps']; print("AVR plug: on=%s  %.1f W  %.1f V  %.0f mA" % (d['1'], d['19']/10, d['20']/10, d['18']))
+g = devs['Power hud HT']; gg = tinytuya.OutletDevice(g['id'],'192.168.1.10',g['local_key'],version=3.5); gg.set_socketTimeout(3)
+d = gg.status()['dps']; print("2-gang: ch1(stereo)=%s ch2(WLED)=%s" % (d['1'], d['2']))
+b = [v for k,v in devs.items() if k.startswith('Gaia')][0]; bb = tinytuya.BulbDevice(b['id'],'192.168.1.11',b['local_key'],version=3.3); bb.set_socketPersistent(True); bb.set_socketTimeout(3)
+o = bb.status()['dps']; print("bulb before: on=%s mode=%s bright=%s" % (o['20'], o['21'], o['22']))
+bb.set_value('21','colour'); bb.set_value('24','00f003e80190'); bb.set_value('20',True); print("bulb: blue ON 3s"); time.sleep(3)
+bb.set_value('24','0000'+'03e8'+'0190'); print("bulb: red 3s"); time.sleep(3)
+bb.set_value('20',False); time.sleep(0.5); bb.set_value('21',o['21']); bb.set_value('24',o['24']); bb.set_value('22',o['22'])
+n = bb.status()['dps']; print("bulb restored: on=%s mode=%s bright=%s" % (n['20'], n['21'], n['22']))
+# ---------- PC ----------
+hdr("PC")
+mac = bytes.fromhex('047C16C7134B'); pkt = b'\xff'*6 + mac*16
+s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM); s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+s.sendto(pkt, ('192.168.1.255', 9)); s.sendto(pkt, ('192.168.1.255', 7)); s.close()
+print("magic packet sent to 192.168.1.255 (PC is on, so nothing visible should happen)")
+for port in (1978,1979):
+    try: socket.create_connection(('192.168.1.8',port),1.5).close(); print("Remote Mouse port %d: open" % port)
+    except Exception: print("Remote Mouse port %d: closed" % port)

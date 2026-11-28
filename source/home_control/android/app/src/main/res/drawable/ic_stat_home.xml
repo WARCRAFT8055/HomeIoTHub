@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon and Quick Settings tile icon: the house with a clapper, white strokes on transparent (Android tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M14,54 L54,18 L94,54" android:strokeColor="#FFFFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M26,46 L26,90 L82,90 L82,46" android:strokeColor="#FFFFFFFF" android:strokeWidth="8" android:strokeLineCap="round" android:strokeLineJoin="round"/>
+    <path android:pathData="M40,68 L68,68 L68,82 L40,82 Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineJoin="round"/>
+    <path android:pathData="M39,56 L66,51 L67,58 L40,63 Z" android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineJoin="round"/>
+</vector>

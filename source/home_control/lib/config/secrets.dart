@@ -1,0 +1,58 @@
+// GENERATED from tuya_devices.json - contains device secrets, do not share this file.
+const kAvrPlugId = 'd787625a5a510b7e57yrmv';
+final kAvrPlugKey = String.fromCharCodes(<int>[
+  104,
+  59,
+  82,
+  71,
+  120,
+  119,
+  43,
+  94,
+  52,
+  105,
+  36,
+  86,
+  90,
+  43,
+  121,
+  120,
+]);
+const kGangId = 'd7d1d5d26c376cfbcehqj6';
+final kGangKey = String.fromCharCodes(<int>[
+  57,
+  46,
+  81,
+  62,
+  124,
+  35,
+  77,
+  64,
+  98,
+  50,
+  121,
+  81,
+  67,
+  119,
+  87,
+  75,
+]);
+const kBulbId = 'd7f5f0d52c968df063mne1';
+final kBulbKey = String.fromCharCodes(<int>[
+  85,
+  39,
+  52,
+  75,
+  72,
+  53,
+  57,
+  38,
+  43,
+  86,
+  82,
+  60,
+  94,
+  119,
+  76,
+  83,
+]);

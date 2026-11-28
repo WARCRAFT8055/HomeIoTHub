@@ -1,0 +1,112 @@
+[
+  {
+    "id": "d7f5f0d52c968df063mne1",
+    "name": "Gaia BH1",
+    "product": "Smart Light",
+    "category": "dj",
+    "online": true,
+    "local_key": "U'4KH59&+VR<^wLS",
+    "ip": "122.171.23.227",
+    "status": {
+      "switch_led": false,
+      "work_mode": "white",
+      "bright_value_v2": 1000,
+      "temp_value_v2": 154,
+      "colour_data_v2": "{\"h\":0,\"s\":1000,\"v\":1000}",
+      "scene_data_v2": "{\"scene_num\":1,\"scene_units\":[{\"bright\":200,\"h\":0,\"s\":0,\"temperature\":0,\"unit_change_mode\":\"static\",\"unit_gradient_duration\":13,\"unit_switch_duration\":14,\"v\":0}]}",
+      "countdown_1": 0,
+      "music_data": "",
+      "control_data": "",
+      "rhythm_mode": "AAAAAAA=",
+      "sleep_mode": "AAA=",
+      "wakeup_mode": "AAA=",
+      "power_memory": "AAEAAAPoA+gD6APo",
+      "do_not_disturb": true
+    },
+    "functions": [
+      "switch_led",
+      "work_mode",
+      "bright_value_v2",
+      "temp_value_v2",
+      "colour_data_v2",
+      "scene_data_v2",
+      "countdown_1",
+      "music_data",
+      "control_data",
+      "rhythm_mode",
+      "sleep_mode",
+      "wakeup_mode",
+      "power_memory",
+      "do_not_disturb"
+    ]
+  },
+  {
+    "id": "d7d1d5d26c376cfbcehqj6",
+    "name": "Power hud HT",
+    "product": "2SW-Modular Touch",
+    "category": "kg",
+    "online": true,
+    "local_key": "9.Q>|#M@b2yQCwWK",
+    "ip": "122.171.23.227",
+    "status": {
+      "switch_1": false,
+      "switch_2": true,
+      "countdown_1": 0,
+      "countdown_2": 0,
+      "relay_status": "last",
+      "cycle_time": "",
+      "random_time": "",
+      "switch_inching": ""
+    },
+    "functions": [
+      "switch_1",
+      "switch_2",
+      "countdown_1",
+      "countdown_2",
+      "relay_status",
+      "cycle_time",
+      "random_time",
+      "switch_inching"
+    ]
+  },
+  {
+    "id": "d787625a5a510b7e57yrmv",
+    "name": "AVR",
+    "product": "16Amp Smart Plug",
+    "category": "cz",
+    "online": true,
+    "local_key": "h;RGxw+^4i$VZ+yx",
+    "ip": "122.171.21.157",
+    "status": {
+      "switch_1": true,
+      "countdown_1": 0,
+      "add_ele": 25,
+      "cur_current": 296,
+      "cur_power": 513,
+      "cur_voltage": 2459,
+      "voltage_coe": 560,
+      "electric_coe": 25887,
+      "power_coe": 14218,
+      "electricity_coe": 2920,
+      "fault": 0,
+      "relay_status": "last",
+      "overcharge_switch": false,
+      "light_mode": "none",
+      "child_lock": false,
+      "cycle_time": "",
+      "random_time": "",
+      "switch_inching": ""
+    },
+    "functions": [
+      "switch_1",
+      "countdown_1",
+      "relay_status",
+      "overcharge_switch",
+      "light_mode",
+      "child_lock",
+      "cycle_time",
+      "random_time",
+      "switch_inching"
+    ]
+  }
+]
